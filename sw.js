@@ -13,6 +13,7 @@ self.addEventListener('activate',event=>event.waitUntil((async()=>{
 self.addEventListener('fetch',event=>{
  const url=new URL(event.request.url)
  url.search=''
+ url.hash=''
  const key=url.href===base?assets[0]:url.href
  if(event.request.method==='GET'&&assets.includes(key))event.respondWith((async()=>{
   const store=await caches.open(cacheName)
