@@ -1,6 +1,6 @@
 const base=self.registration.scope
 const prefix='section:'+base+':'
-const cacheName=prefix+'6fb9882204f30413'
+const cacheName=prefix+'ee842adc86fba5c1'
 const assets=["index.html","manifest.webmanifest","icon.png"].map(path=>new URL(path,base).href)
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const store=await caches.open(cacheName)
